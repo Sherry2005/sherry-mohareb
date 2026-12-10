@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://sherry-mohareb.vercel.app/sitemap.xml
